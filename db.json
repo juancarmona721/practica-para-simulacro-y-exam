@@ -7,5 +7,18 @@
         "name": "Juan Carmona"
         }
     ],
-    "hardware": []
+    "products": [
+        {
+        "id": "1",
+        "productName": "Monitor Gamer",
+        "productPrice": 800,
+        "productStock": 2
+        },
+        {
+        "id": "2",
+        "productName": "Teclado Mecánico",
+        "productPrice": 150,
+        "productStock": 20
+        }
+    ]
 }
